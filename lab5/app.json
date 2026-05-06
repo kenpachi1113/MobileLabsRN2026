@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Shop App",
+    "slug": "lab5",
+    "scheme": "lab5",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#4A90E2" } }
+  }
+}

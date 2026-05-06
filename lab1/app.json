@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "FirstMobileApp",
+    "slug": "lab1",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light"
+  }
+}
